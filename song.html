@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <link rel="icon" href="data:,"><title>Pelican 骑行西湖 · 千年中国</title><link href="./studio.css" rel="stylesheet">
+</head>
+<body>
+<main data-stage="song">
+ <header>
+  <div class="brand">
+   <svg class="seal" viewBox="0 0 54 54" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round">
+   <circle cx="27" cy="27" r="24.5" stroke-width="1.5" />
+   <circle cx="34" cy="15" r="4.7" fill="#cc633f" stroke="none"/>
+   <path d="M5 31Q12 29 20 15Q24 23 31 26L37 22L48 31M12 34L42 34M16 38L33 38M24 42L30 42" stroke-width="1.7"/>
+   <path d="M13 31Q21 28 25 22M31 26L37 30M33 38H37" stroke-width="1.3"/>
+   </svg>
+   <div><h1><em>Pelican</em> 骑行西湖<span> · </span>千年中国</h1><p>WEST LAKE &nbsp; / &nbsp; A JOURNEY THROUGH TIME</p></div>
+  </div>
+  <div class="state"><i></i>第二段 · 第一版已定稿</div>
+ </header>
+ <section id="stage" aria-label="动画播放器">
+  <div class="viewport">
+   <canvas id="film" width="1280" height="720" aria-label="南宋临安湖岸三维预演"></canvas>
+   <div id="loading" role="status">正在载入湖岸与舟楫…</div>
+   <button id="full" title="全屏预览" aria-label="全屏预览"><svg viewBox="0 0 24 24"><path d="M4 9V4H9M15 4H20V9M20 15V20H15M9 20H4V15"/></svg></button>
+  </div>
+  <div class="controls">
+   <button id="toggle" disabled aria-label="播放" title="播放 / 暂停"><svg viewBox="0 0 24 24"><path id="playGlyph" d="M7 4L20 12L7 20Z" fill="currentColor"/></svg></button>
+   <button id="restart" disabled aria-label="重新播放" title="重新播放"><svg viewBox="0 0 24 24"><path d="M4 10a8.2 8.2 0 1 1 1 7M4 4v6h6"/></svg></button>
+   <time id="clock">00:00.00</time>
+   <input id="seek" type="range" min="0" max="180" step="1" value="0" aria-label="逐帧定位" disabled>
+   <time>00:07.50</time>
+   <button id="sound" disabled aria-label="静音" title="声音开关"><svg viewBox="0 0 24 24"><path d="M3 9H7L12 5V19L7 15H3Z"/><path id="wave" d="M15 9Q18 12 15 15M18 6Q24 12 18 18"/></svg></button>
+  </div>
+ </section>
+ <section class="export">
+  <div class="info"><div class="chapter">贰</div>
+    <div><h2>宋朝 <span>临安茶市</span></h2><small id="status" role="status">加载中…</small></div>
+  </div>
+  <div class="actions">
+   <select id="size" aria-label="渲染分辨率"><option value="720">720p · 24 fps</option><option selected value="1080">1080p · 24 fps</option></select>
+   <button disabled id="render" title="高画质逐帧渲染，自动生成下载文件">渲染本段</button>
+   <button disabled id="record" title="用 MediaRecorder 实时录制，掉帧时尝试逐帧重绘"><svg viewBox="0 0 24 24"><path d="M4 15V20H20V15M12 3V15M7 10L12 15L17 10"/></svg>导出本段</button>
+   <a hidden id="save" download>下载视频</a>
+  </div>
+ </section>
+ <div class="progress" hidden><progress value="0" max="180"></progress><b>0%</b></div>
+ <footer><a href="./tang.html">← 唐朝定稿</a><span>第 02 段　/　共 09 段</span><a href="./10_Documentation/宋段考据.md" target="_blank" rel="noopener">宋段考据 ↗</a><a href="./yuan.html">元朝 →</a></footer>
+</main>
+<script type="importmap">{"imports":{"./06_Scenes/sound.js":"./06_Scenes/songSound.js"}}</script>
+<script type="module" src="./06_Scenes/studio.js"></script>
+<script>if(location.protocol==='file:')document.querySelector('#loading').textContent='请从工程目录双击 Start.cmd 启动，以加载本地模型。'</script>
+</body>
+</html>

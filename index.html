@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <link rel="icon" href="data:,"><title>Pelican 骑行西湖 · 千年中国</title><link href="./studio.css" rel="stylesheet">
+<link rel="stylesheet" href="./film.css">
+</head>
+<body>
+<main>
+ <header>
+  <div class="brand">
+   <svg class="seal" viewBox="0 0 54 54" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round">
+   <circle cx="27" cy="27" r="24.5" stroke-width="1.5" />
+   <circle cx="34" cy="15" r="4.7" fill="#cc633f" stroke="none"/>
+   <path d="M5 31Q12 29 20 15Q24 23 31 26L37 22L48 31M12 34L42 34M16 38L33 38M24 42L30 42" stroke-width="1.7"/>
+   <path d="M13 31Q21 28 25 22M31 26L37 30M33 38H37" stroke-width="1.3"/>
+   </svg>
+   <div><h1><em>Pelican</em> 骑行西湖<span> · </span>千年中国</h1><p>WEST LAKE &nbsp; / &nbsp; A JOURNEY THROUGH TIME</p></div>
+  </div>
+
+  <div class="state"><i></i>全片　·　81 秒　·　24 帧/秒</div>
+ </header>
+ <section id="player" aria-label="全片">
+  <video id="picture" playsinline preload="metadata" controls poster="./08_Final/WestLake_Cover.png" aria-label="Pelican 骑行西湖 · 千年中国"></video>
+  <button id="watch" hidden aria-label="播放全片"><svg viewBox="0 0 26 26"><path d="M6 2L24 13 6 24Z" fill="currentColor"/></svg></button>
+ </section>
+ <section class="export">
+  <div class="info"><div class="chapter">壹</div><div><h2 id="part">唐朝 <span>钱塘湖畔</span></h2><small id="cue">从西湖骑到钱塘江</small></div></div>
+  <div class="actions">
+   <select id="stream" aria-label="清晰度"><option value="1080">1080p 高清</option><option value="720">720p 轻量</option></select>
+   <a id="studio" href="./edition.html?chapter=tang">本段 3D 预览</a>
+   <a id="download" download href="./08_Final/Edition2/WestLake_720p24.mp4">下载全片</a>
+  </div>
+ </section>
+ <nav aria-label="按时代跳转"></nav>
+ <footer>
+  <a href="./08_Final/WestLake_Cover.png" download>独立封面</a>
+  <a href="./08_Final/旅人发式与冠帽.jpg" target="_blank" rel="noopener">旅人造型</a>
+  <a href="./07_Renders/Edition2/杭州六景.jpg" target="_blank" rel="noopener">杭州六景</a>
+  <a href="./08_Final/Edition2/九段画面.jpg" target="_blank" rel="noopener">九段画面</a>
+  <a id="clip" download>下载当前段</a>
+  <a href="./08_Final/Edition2/WestLake_Mix.wav" download>配乐与环境声</a>
+  <a id="build" href="./assembly.html">全片合成</a>
+ </footer>
+</main>
+<script src="./06_Scenes/player81.js"></script>
+</body></html>

@@ -1,0 +1,1302 @@
+{
+  "project": "Pelican骑行西湖·千年中国",
+  "totalStages": 9,
+  "completedStages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "approvedStages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "currentStage": {
+    "id": 9,
+    "name": "当代中国",
+    "title": "钱塘向晚",
+    "revision": 2,
+    "status": "exported_pending_feedback",
+    "timeline": {
+      "start": 60,
+      "stopExclusive": 81,
+      "firstFrame": 1440,
+      "lastFrame": 1943
+    },
+    "videoQA": {
+      "decodedFrames": 504,
+      "ordered": true,
+      "video": "H.264",
+      "audio": "AAC 48 kHz stereo"
+    },
+    "clothing": {
+      "pelican": "湖蓝",
+      "traveler": "侧分短发、珊瑚色夹克、牛仔裤与运动鞋"
+    }
+  },
+  "currentVideo": "07_Renders/Edition2/09_modern_1080p.mp4",
+  "currentVideoSHA256": "4f7765f22325388de582a684944317222b5babc5e0fa576bbee5e2d8bf3cb2b5",
+  "frames": 504,
+  "fps": 24,
+  "videoDuration": 21,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "keyframes": "07_Renders/Edition2/frames",
+  "assetList": "10_Documentation/钱塘向晚第二版.md",
+  "cast": [
+    "Pelican（新建原创形象）",
+    "原创虚构唐代旅人"
+  ],
+  "changeRequests": [
+    {
+      "request": "调整头身比例并拉长身体，保留 Pelican 的大眼睛，延长尾羽",
+      "revision": 2,
+      "status": "revised_after_feedback"
+    },
+    {
+      "request": "椭圆形躯干后部延长并自然过渡到尾羽，调整翼根和腿根，细化灌木",
+      "revision": 3,
+      "status": "revised_after_feedback"
+    },
+    {
+      "request": "略微拉长及收细 Pelican 颈部，加大喉囊，让喙向前伸。旅人只调整袍色，保留人物面部和身形。",
+      "revision": 4,
+      "status": "approved"
+    },
+    {
+      "stage": 8,
+      "revision": 1,
+      "request": "第八段旅人改为短发与日常装，保留已定的五官、身材和乘坐姿势。",
+      "status": "approved"
+    }
+  ],
+  "userConfirmed": false,
+  "confirmationRequired": null,
+  "canStartNextStage": false,
+  "finalAssemblyStarted": true,
+  "notes": [
+    "唐朝第四版已通过，永久保留原模型、原渲染、镜头与时间轴。后续仅改变角色的服装着色。",
+    "宋朝第一版已通过。原视频、动画及配色定稿保留，已授权制作第三段元朝。九段全部确认后才可合成。",
+    "元朝第一版已通过。定稿和局部动画保留。已获用户授权制作第四段明朝。",
+    "明朝第一版已通过，定稿视频和局部动画已保存，已获用户授权制作第五段清朝。",
+    "清朝第一版已通过。原始画面、音频和视频完整保留，已授权制作第六段。",
+    "第六段近代革命时期第一版已通过。定稿和环境音保留，已授权开始第七段。",
+    "第七段农村合作社时期第一版已通过。保留原片与环境声，已获授权开始第八段。",
+    "改革开放时期第一版已通过。短发、夹克和长裤定稿。",
+    "第九段和九段合成版都已交付。按用户指示连续完成，独立版本及历次通过的原片均保留在本地。",
+    "全片版见 final。currentStage、frames 与 currentVideo 记录最后独立导出的第九段。",
+    "第二版保留原片与所有已通过阶段。第一至第六段沿用上一版汇总镜头，第七至九段按用户要求修订。"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "git": "tang-v1",
+      "video": "07_Renders/Pelican_01_Tang_1080p_24fps.mp4",
+      "sha256": "58ff05b08fc541b662f8a1beb66336dfc69e0af43646e4c5c1ed4a13a1f31c60",
+      "status": "revision_requested"
+    },
+    {
+      "revision": 2,
+      "git": "tang-v2",
+      "video": "07_Renders/v2/Pelican_01_Tang_v2_1080p_24fps.mp4",
+      "sha256": "bf5d989151fbde52cd0ced7e89f19d95ed1dc469080b10727bcd0549b5df7e5e",
+      "status": "revision_requested"
+    },
+    {
+      "revision": 3,
+      "git": "tang-v3",
+      "video": "07_Renders/v3/Pelican_01_Tang_v3_1080p_24fps.mp4",
+      "sha256": "e0f6a948164b2ffc80035adda004bf6ccab435d63012c8f4e8b48d8f67e9100d",
+      "status": "revision_requested"
+    }
+  ],
+  "lightPreview": "07_Renders/Edition2/09_modern_720p.mp4",
+  "characterContinuity": {
+    "reference": {
+      "stage": 1,
+      "revision": 4
+    },
+    "status": "locked",
+    "locked": true,
+    "afterApproval": "唐朝段通过后，锁定两位角色的模型。后续阶段沿用定稿的角色比例、五官、羽毛及衣服形制，仅改变角色服装的着色。",
+    "tangColors": {
+      "pelican": "朱红",
+      "traveler": "靛蓝"
+    },
+    "check": "node 09_Scripts/checkCast.mjs",
+    "method": "角色文件校验所有字节。服装文件仅跳过顶点 RGB，需另行复核肤色和非织物细节。",
+    "sha256": {
+      "02_Characters/pelican.glb": "8313fe92d780dddaa6b8701e582ece4d0c41034160c3a4c5b38bc472d7667c83",
+      "02_Characters/travelerHead.glb": "2dd0356e046647b4dc0e4c02ee05c3c9ad22f6ea1f8ba9f009fcfc873d5b927b",
+      "04_Clothing/robe.glb": "7be8a12122a4d5810a05083f0090d510e3ab46404555521fc12254bd0f0f03a5",
+      "04_Clothing/traveler.glb": "25b2ce693272105db1cc4da0bac1880f5e535068352981c8fb643fa8289ad98a",
+      "04_Clothing/legs.glb": "d9ee4ea29b848c57234d19e6f15a22a7f7716af422e93e61837a5d57e6451e99"
+    },
+    "referenceGit": "tang-v4",
+    "originalFileSHA256": {
+      "02_Characters/pelican.glb": "8313fe92d780dddaa6b8701e582ece4d0c41034160c3a4c5b38bc472d7667c83",
+      "02_Characters/travelerHead.glb": "2dd0356e046647b4dc0e4c02ee05c3c9ad22f6ea1f8ba9f009fcfc873d5b927b",
+      "04_Clothing/robe.glb": "c719dae48d8c6be4e663ba77a6f23542a4f9eacd056e9d317e7362021f112640",
+      "04_Clothing/traveler.glb": "1b5949a102f531819583010f049fe1aa341c51c7c96cca375a321cdd53d63046",
+      "04_Clothing/legs.glb": "507e09a143f5d516f327b325ffb8cde32cf0c08f3eb8b43522b3e9c11d56e8e2"
+    },
+    "exceptions": [
+      {
+        "stage": 8,
+        "subject": "虚构旅人",
+        "reference": "currentStage.designOverride",
+        "preserveOriginals": true,
+        "faceAndEyeVerticesMatched": 12320
+      }
+    ]
+  },
+  "approvals": [
+    {
+      "id": 1,
+      "name": "唐朝",
+      "title": "钱塘湖畔",
+      "revision": 4,
+      "status": "approved",
+      "git": "tang-v4",
+      "revisionCommit": "7c5654e",
+      "confirmation": "可以，锁定角色模型并开始第二段宋朝动画",
+      "date": "2026-12-12",
+      "video": "07_Renders/v4/Pelican_01_Tang_v4_1080p_24fps.mp4",
+      "sha256": "04040f96784b9f17c87a08691d11ab081cede66236d2c2184a3741f0ff513b8e",
+      "lightPreview": "07_Renders/v4/Pelican_01_Tang_v4_720p_24fps.mp4",
+      "keyframes": "07_Renders/v4/frames",
+      "out": {
+        "time": 7.5,
+        "x": 23.15219187,
+        "z": 0.864900755,
+        "metres": 25.21875,
+        "speedMps": 3.775,
+        "yaw": -0.130771338,
+        "wheelAngle": -60.044642857,
+        "crankAngle": -25.733418367,
+        "source": "06_Scenes/path.js + 06_Scenes/tang.js"
+      }
+    },
+    {
+      "id": 2,
+      "name": "宋朝",
+      "title": "临安茶市",
+      "revision": 1,
+      "status": "approved",
+      "timeline": {
+        "start": 7.5,
+        "stopExclusive": 15,
+        "firstFrame": 180,
+        "lastFrame": 359
+      },
+      "clothing": {
+        "pelican": "青碧地金边",
+        "traveler": "杏色配深褐缘",
+        "path": "04_Clothing/Song/",
+        "scope": "只改服装顶点 RGB"
+      },
+      "videoQA": {
+        "decodedFrames": 180,
+        "ordered": true,
+        "video": "H.264",
+        "audio": "AAC 48 kHz stereo"
+      },
+      "git": "song-v1",
+      "revisionCommit": "dbaa6d2",
+      "confirmation": "可以，请继续",
+      "date": "2026-12-12",
+      "video": "07_Renders/Song_v1/Pelican_02_Song_v1_1080p_24fps.mp4",
+      "sha256": "1edb2f43df3d7c0591d430fe6d24cd6f0a4c1e23983416fb7dc279a7266f3815",
+      "lightPreview": "07_Renders/Song_v1/Pelican_02_Song_v1_720p_24fps.mp4",
+      "lightPreviewSHA256": "6fd1c80aceb6607feb3eb5aa120081a670b5ca1d055053c783e2a77605003ede",
+      "keyframes": "07_Renders/Song_v1/frames",
+      "out": {
+        "time": 15,
+        "x": 53.28066442250791,
+        "z": 9.366079564268711,
+        "metres": 56.625,
+        "speedMps": 4.6,
+        "yaw": -0.4084643198143425,
+        "wheelAngle": -134.82142857142858,
+        "crankAngle": -57.780612244897966,
+        "cameraOffset": [
+          -2.06,
+          2.74,
+          7.07
+        ],
+        "lookOffset": [
+          0.57,
+          1.52,
+          0
+        ],
+        "fov": 38.54,
+        "source": "06_Scenes/path.js + 06_Scenes/song.js + 06_Scenes/songMarket.js"
+      }
+    },
+    {
+      "id": 3,
+      "name": "元朝",
+      "title": "湖滨锦市",
+      "revision": 1,
+      "status": "approved",
+      "timeline": {
+        "start": 15,
+        "stopExclusive": 22.5,
+        "firstFrame": 360,
+        "lastFrame": 539
+      },
+      "clothing": {
+        "pelican": "宝蓝金边",
+        "traveler": "赭红",
+        "path": "04_Clothing/Yuan/",
+        "scope": "只改服装顶点 RGB"
+      },
+      "videoQA": {
+        "decodedFrames": 180,
+        "ordered": true,
+        "video": "H.264",
+        "audio": "AAC 48 kHz stereo"
+      },
+      "git": "yuan-v1",
+      "revisionCommit": "92440d3",
+      "confirmation": "继续，很可以",
+      "date": "2026-12-12",
+      "video": "07_Renders/Yuan_v1/Pelican_03_Yuan_v1_1080p_24fps.mp4",
+      "sha256": "1c359ccd5263640f5cdb0cf50e74415b50a098d232d5b44e2c5e18de8bce824e",
+      "lightPreview": "07_Renders/Yuan_v1/Pelican_03_Yuan_v1_720p_24fps.mp4",
+      "lightPreviewSHA256": "43b9429b55ca5efef800f3c0203277fdaeaedf248713114444a7611582ab977b",
+      "keyframes": "07_Renders/Yuan_v1/frames",
+      "out": {
+        "time": 22.5,
+        "x": 85.52545864498956,
+        "z": 28.52047451768014,
+        "metres": 94.21875,
+        "speedMps": 5.425000000000001,
+        "yaw": -0.6468555708782038,
+        "wheelAngle": -224.33035714285714,
+        "crankAngle": -96.14158163265306,
+        "cameraOffset": [
+          -4.850174091326733,
+          1.89,
+          5.409760741827951
+        ],
+        "lookOffset": [
+          0.47080986708128225,
+          1.63,
+          0.3555813114590041
+        ],
+        "fov": 37.99,
+        "source": "06_Scenes/path.js + 06_Scenes/yuan.js + 06_Scenes/yuanWharf.js"
+      }
+    },
+    {
+      "id": 4,
+      "name": "明朝",
+      "title": "荷塘听雨",
+      "revision": 1,
+      "status": "approved",
+      "timeline": {
+        "start": 22.5,
+        "stopExclusive": 30,
+        "firstFrame": 540,
+        "lastFrame": 719
+      },
+      "clothing": {
+        "pelican": "绛紫金边",
+        "traveler": "月白配青蓝缘",
+        "path": "04_Clothing/Ming/",
+        "scope": "只改服装顶点 RGB"
+      },
+      "videoQA": {
+        "decodedFrames": 180,
+        "ordered": true,
+        "video": "H.264",
+        "audio": "AAC 48 kHz stereo"
+      },
+      "git": "ming-v1",
+      "revisionCommit": "55cefed",
+      "confirmation": "可以，请继续",
+      "date": "2026-12-12",
+      "video": "07_Renders/Ming_v1/Pelican_04_Ming_v1_1080p_24fps.mp4",
+      "sha256": "255a02d65f82fbd94a8fb1e7eca776c0672284123c7c9a0062e3b98c75ba1b05",
+      "lightPreview": "07_Renders/Ming_v1/Pelican_04_Ming_v1_720p_24fps.mp4",
+      "lightPreviewSHA256": "7ebbdaab07018018ccedbb7553e6297f82958c54a60d677b90dd1c81acc32cf8",
+      "keyframes": "07_Renders/Ming_v1/frames",
+      "out": {
+        "time": 30,
+        "x": 117.76138123799346,
+        "z": 58.062576431600846,
+        "metres": 138,
+        "speedMps": 6.25,
+        "yaw": -0.8227379891241843,
+        "wheelAngle": -328.57142857142856,
+        "crankAngle": -140.81632653061223,
+        "cameraOffset": [
+          -3.805932704350622,
+          1.927,
+          5.278037158826599
+        ],
+        "lookOffset": [
+          0.31357993709944554,
+          1.647,
+          0.3379180715035936
+        ],
+        "fov": 39.844,
+        "source": "06_Scenes/path.js + 06_Scenes/ming.js + 06_Scenes/mingPond.js + 06_Scenes/mingRain.js"
+      }
+    },
+    {
+      "id": 5,
+      "name": "清朝",
+      "title": "三潭印月",
+      "revision": 1,
+      "status": "approved",
+      "timeline": {
+        "start": 30,
+        "stopExclusive": 37.5,
+        "firstFrame": 720,
+        "lastFrame": 899
+      },
+      "clothing": {
+        "pelican": "孔雀蓝金边",
+        "traveler": "琥珀色",
+        "path": "04_Clothing/Qing/",
+        "scope": "只改服装顶点 RGB"
+      },
+      "videoQA": {
+        "decodedFrames": 180,
+        "ordered": true,
+        "video": "H.264",
+        "audio": "AAC 48 kHz stereo"
+      },
+      "git": "qing-v1",
+      "revisionCommit": "d7a22e3",
+      "confirmation": "可以，音乐最后再统一修复没问题吧（回答我就行，不用重新渲染视频，直接开始第六段近代革命时期动画）",
+      "date": "2026-12-12",
+      "video": "07_Renders/Qing_v1/Pelican_05_Qing_v1_1080p_24fps.mp4",
+      "sha256": "35f7fb230482fdd95ddc651dae5fb9f1715b1239009ede72c5ea0b922e4e6ade",
+      "lightPreview": "07_Renders/Qing_v1/Pelican_05_Qing_v1_720p_24fps.mp4",
+      "lightPreviewSHA256": "316587fc28cc9ce49a6bbc4494eba7ca470f3469959609450ed2969f24d14637",
+      "keyframes": "07_Renders/Qing_v1/frames",
+      "out": {
+        "time": 37.5,
+        "x": 149.18957190534988,
+        "z": 96.86868463597283,
+        "metres": 187.96875,
+        "speedMps": 7.075,
+        "yaw": -0.9477983798120855,
+        "wheelAngle": -447.5446428571429,
+        "crankAngle": -191.8048469387755,
+        "cameraOffset": [
+          -4.159858077780285,
+          1.497,
+          5.315833027167626
+        ],
+        "lookOffset": [
+          0.2952370901951163,
+          1.66,
+          0.4109392419483941
+        ],
+        "fov": 38.989000000000004,
+        "source": "06_Scenes/path.js + 06_Scenes/qing.js + 06_Scenes/qingIsland.js + 06_Scenes/qingLight.js"
+      }
+    },
+    {
+      "id": 6,
+      "name": "近代革命时期",
+      "title": "湖滨晨曲",
+      "revision": 1,
+      "status": "approved",
+      "timeline": {
+        "start": 37.5,
+        "stopExclusive": 45,
+        "firstFrame": 900,
+        "lastFrame": 1079
+      },
+      "clothing": {
+        "pelican": "藏蓝金边",
+        "traveler": "浅灰蓝",
+        "path": "04_Clothing/Republic/",
+        "scope": "只改服装顶点 RGB"
+      },
+      "videoQA": {
+        "decodedFrames": 180,
+        "ordered": true,
+        "video": "H.264",
+        "audio": "AAC 48 kHz stereo",
+        "mix": "environmental effects only, music deferred"
+      },
+      "git": "republic-v1",
+      "revisionCommit": "54700f8",
+      "confirmation": "可以，继续",
+      "date": "2026-12-12",
+      "video": "07_Renders/Republic_v1/Pelican_06_Republic_v1_1080p_24fps.mp4",
+      "sha256": "b2d78843668184d778bba383c7e5d8214b5d45e55ede0ab09c728f8e50624104",
+      "lightPreview": "07_Renders/Republic_v1/Pelican_06_Republic_v1_720p_24fps.mp4",
+      "lightPreviewSHA256": "08c8f212fccc694c93195689e94d844a90af576af54f27676b39396bcb28ba24",
+      "keyframes": "07_Renders/Republic_v1/frames",
+      "out": {
+        "time": 45,
+        "x": 179.7001962227161,
+        "z": 143.99078299014175,
+        "metres": 244.125,
+        "speedMps": 7.9,
+        "yaw": -1.0383005447935212,
+        "wheelAngle": -581.25,
+        "crankAngle": -249.10714285714286,
+        "cameraOffset": [
+          5.59863101794391,
+          2.158,
+          -3.729753440231181
+        ],
+        "lookOffset": [
+          0.2467349794309487,
+          1.713,
+          0.4187097442443981
+        ],
+        "fov": 38.96699999999999,
+        "source": "06_Scenes/path.js + 06_Scenes/republic.js + 06_Scenes/republicWalk.js + 06_Scenes/republicPath.js"
+      }
+    },
+    {
+      "id": 7,
+      "name": "农村合作社时期",
+      "title": "稻香渔歌",
+      "revision": 1,
+      "status": "approved",
+      "timeline": {
+        "start": 45,
+        "stopExclusive": 52.5,
+        "firstFrame": 1080,
+        "lastFrame": 1259
+      },
+      "clothing": {
+        "pelican": "劳动布蓝金边",
+        "traveler": "暖灰色",
+        "path": "04_Clothing/Coop/",
+        "scope": "只改服装顶点 RGB"
+      },
+      "videoQA": {
+        "decodedFrames": 180,
+        "ordered": true,
+        "video": "H.264",
+        "audio": "AAC 48 kHz stereo",
+        "mix": "environmental effects only, music deferred"
+      },
+      "git": "coop-v1",
+      "revisionCommit": "e0408a5",
+      "confirmation": "可以，继续",
+      "date": "2026-12-12",
+      "video": "07_Renders/Coop_v1/Pelican_07_Coop_v1_1080p_24fps.mp4",
+      "sha256": "4576758f385f593541799f6b6e301c6cbaab2f1d6f5c431147cf626554d0d24b",
+      "lightPreview": "07_Renders/Coop_v1/Pelican_07_Coop_v1_720p_24fps.mp4",
+      "lightPreviewSHA256": "6dcdb80a28a362efe3795bd000da1f69a008e92407aedf0c2610f2aa811b5423",
+      "keyframes": "07_Renders/Coop_v1/frames",
+      "out": {
+        "time": 52.5,
+        "x": 209.39642547950115,
+        "z": 198.79467247001128,
+        "metres": 306.46875,
+        "speedMps": 8.725000000000001,
+        "yaw": -1.1059386478728,
+        "wheelAngle": -729.6875,
+        "crankAngle": -312.7232142857143,
+        "cameraOffset": [
+          6.655123503343349,
+          1.753,
+          -1.7378766225618367
+        ],
+        "lookOffset": [
+          0.18738755547297736,
+          1.66,
+          0.37364408740653426
+        ],
+        "fov": 38.892999999999994,
+        "source": "06_Scenes/path.js + 06_Scenes/coop.js + 06_Scenes/coopInlet.js + 06_Scenes/coopPath.js"
+      }
+    },
+    {
+      "id": 8,
+      "name": "改革开放时期",
+      "title": "湖滨新色",
+      "revision": 1,
+      "status": "approved",
+      "timeline": {
+        "start": 52.5,
+        "stopExclusive": 60,
+        "firstFrame": 1260,
+        "lastFrame": 1439
+      },
+      "designOverride": {
+        "scope": "第八段旅人",
+        "requested": "换成夹克衬衫长裤，并且去帽，改短发",
+        "preserve": [
+          "原脸、表情与眼部关节",
+          "身材比例和乘坐位置",
+          "Pelican 造型及自行车"
+        ],
+        "update": "风车经过时从合作社段定稿的帽装过渡到短发、翻领夹克、衬衫、长裤和运动鞋。"
+      },
+      "lookSheet": "07_Renders/Reform_v1/旅人新装.jpg",
+      "clothing": {
+        "pelican": "橙红与深蓝",
+        "traveler": "侧分短发、青蓝翻领夹克、条纹衬衫、牛仔裤、运动鞋",
+        "path": "04_Clothing/Reform/",
+        "head": "02_Characters/reformHead.glb",
+        "scope": "Pelican 只改衣装顶点 RGB。旅人沿用面部与乘坐姿态，按用户新指示换发式与衣装。",
+        "firstNewFrame": 26
+      },
+      "videoQA": {
+        "decodedFrames": 180,
+        "ordered": true,
+        "video": "H.264",
+        "audio": "AAC 48 kHz stereo",
+        "mix": "environmental effects only, music deferred"
+      },
+      "git": "reform-v1",
+      "revisionCommit": "ca62abc",
+      "confirmation": "可以，继续",
+      "date": "2026-12-12",
+      "video": "07_Renders/Reform_v1/Pelican_08_Reform_v1_1080p_24fps.mp4",
+      "sha256": "cb06c4a9996013fa6d86eae312d93a08270bcbafe8a9f04533545ee49af35343",
+      "lightPreview": "07_Renders/Reform_v1/Pelican_08_Reform_v1_720p_24fps.mp4",
+      "lightPreviewSHA256": "a19090c2b850969023dab1a21c625e4bee2f8c45aabbdcd92d026fa20b22c31d",
+      "keyframes": "07_Renders/Reform_v1/frames",
+      "out": {
+        "time": 60,
+        "x": 238.4174578697041,
+        "z": 260.87267529829023,
+        "metres": 375,
+        "speedMps": 9.55,
+        "yaw": -1.158138382497678,
+        "wheelAngle": -892.8571428571429,
+        "crankAngle": -382.65306122448976,
+        "cameraOffset": [
+          -7.627181465511309,
+          3.315,
+          1.62090958790451
+        ],
+        "lookOffset": [
+          0.2157625183572039,
+          1.509,
+          0.49283925946717894
+        ],
+        "fov": 39.015,
+        "source": "06_Scenes/path.js + 06_Scenes/reform.js + 06_Scenes/reformLake.js + 06_Scenes/reformPath.js"
+      }
+    }
+  ],
+  "continuityIn": {
+    "time": 60,
+    "x": 238.4174578697041,
+    "z": 260.87267529829023,
+    "metres": 375,
+    "speedMps": 9.55,
+    "yaw": -1.158138382497678,
+    "wheelAngle": -892.8571428571429,
+    "crankAngle": -382.65306122448976,
+    "cameraOffset": [
+      -7.627181465511309,
+      3.315,
+      1.62090958790451
+    ],
+    "lookOffset": [
+      0.2157625183572039,
+      1.509,
+      0.49283925946717894
+    ],
+    "fov": 39.015,
+    "source": "06_Scenes/path.js + 06_Scenes/reform.js + 06_Scenes/reformLake.js + 06_Scenes/reformPath.js"
+  },
+  "lightPreviewSHA256": "0c48886eef4d8343fe0262468e5c91658b5f33132889a8f7e5b7c3a52495bc66",
+  "keyframeSheet": "07_Renders/Edition2/杭州六景.jpg",
+  "historicalSources": "10_Documentation/钱塘向晚第二版.md",
+  "pendingRevisions": [],
+  "verification": "10_Documentation/钱塘向晚第二版.md",
+  "audioPlan": {
+    "status": "completed",
+    "title": "水光随行",
+    "bpm": 96,
+    "bars": 32,
+    "channels": 2,
+    "sampleRate": 48000,
+    "length": 3888000,
+    "source": [
+      "06_Scenes/score81.js",
+      "06_Scenes/mix81.js"
+    ],
+    "mix": "08_Final/Edition2/WestLake_Mix.wav",
+    "tailSeconds": 1
+  },
+  "beforeAssembly": {
+    "status": "completed_in_separate_edition",
+    "authorizedBy": "用户要求汇总时修订前面各时期旅人的头发和发饰。",
+    "preserveApprovedFiles": true,
+    "requireSeparateReview": false,
+    "actions": [
+      {
+        "id": 3,
+        "request": "元代发式和帽饰，另查本时期资料。"
+      },
+      {
+        "id": 4,
+        "request": "明代发式和帽饰，区分元代与清代。"
+      },
+      {
+        "id": 5,
+        "request": "清代发式、辫发与帽饰，区别于明代。"
+      },
+      {
+        "id": 7,
+        "request": "合作社时期旅人去古代幞头，改相应年代的短发。",
+        "transition": "修订时也须同步更新第八段第 0–25 帧，维持头发和服装的接续。"
+      }
+    ],
+    "transitions": "接续各段片头与片尾，近代第六段一并复核。按本次要求另存修订版后直接合成。",
+    "performed": [
+      "保留唐朝幞头",
+      "南宋缩短的直脚幞头",
+      "元代钹笠与耳侧辫",
+      "明代方巾",
+      "清代六瓣小帽、剃额与长辫",
+      "近代去帽，侧分短发",
+      "合作社时期短发加劳动布帽",
+      "第八段前 26 帧接续劳动布帽，随后去帽",
+      "当代延续第八段短发"
+    ]
+  },
+  "deliveryInstruction": "第九段独立输出后不暂停。再修订前期的头发和帽式，保留原片，重新制作连续配乐，合成九段并另做封面。",
+  "assemblyAuthorized": true,
+  "finalAssemblyCompleted": true,
+  "final": {
+    "status": "delivered",
+    "authorization": "按用户最新指示不在第九段暂停。前八段通过，未将本次汇总视为用户已验收第九段或全片。",
+    "date": "2026-12-12",
+    "video": {
+      "path": "08_Final/Edition2/Pelican_WestLake_Through_History_1080p24.mp4",
+      "bytes": 258735755,
+      "sha256": "d41ff1a5d7fcbb5e4552fad1f9ad011b7c36fe212f4b3e85f1bdb2080f5c8513"
+    },
+    "proxy": {
+      "path": "08_Final/Edition2/WestLake_720p24.mp4",
+      "bytes": 83328142,
+      "sha256": "06cb3044b01d11ef62f1e6d07d76dd6ac114962ea306f2390d0049e37132691d"
+    },
+    "audio": {
+      "path": "08_Final/Edition2/WestLake_Mix.wav",
+      "bytes": 15552044,
+      "sha256": "4b661f6a40afebca80143a2d2c2e451a9e07390e4a39c9c6ffbcb5aa8b8770e6"
+    },
+    "cover": {
+      "path": "08_Final/WestLake_Cover.png",
+      "sha256": "1895d76288cdc256f703c099766e2b99b301260c2da609da550459280b905884",
+      "bytes": 2405568,
+      "title": "骑行西湖 · 千年杭州"
+    },
+    "coverIncludedInVideo": false,
+    "frames": 1944,
+    "fps": 24,
+    "duration": 81,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "format": "H.264 / AAC-LC",
+    "sheet": "08_Final/Edition2/九段画面.jpg",
+    "heads": "08_Final/旅人发式与冠帽.jpg",
+    "verification": "10_Documentation/钱塘向晚第二版.md",
+    "chapters": [
+      {
+        "stage": 1,
+        "path": "07_Renders/Continuity/01_tang_1080p.mp4",
+        "sha256": "3a27fc02ec0e2a1f515cb32f345e9e622c73bab8119c2948b07304c5de6a6610",
+        "bytes": 23731081,
+        "frames": 180,
+        "start": 0,
+        "stopExclusive": 7.5,
+        "look": "保留唐朝幞头"
+      },
+      {
+        "stage": 2,
+        "path": "07_Renders/Continuity/02_song_1080p.mp4",
+        "sha256": "048c00e24058530b60f2f3852135304d0c0bb923bbbc8b39ebc751ecbdcf3b3f",
+        "bytes": 25087114,
+        "frames": 180,
+        "start": 7.5,
+        "stopExclusive": 15,
+        "look": "南宋缩短的直脚幞头"
+      },
+      {
+        "stage": 3,
+        "path": "07_Renders/Continuity/03_yuan_1080p.mp4",
+        "sha256": "6354c366bdb8ce86e54abf0c100ea63004c6d4f1a9c236fc51bb3526feff6a7f",
+        "bytes": 23514000,
+        "frames": 180,
+        "start": 15,
+        "stopExclusive": 22.5,
+        "look": "元代钹笠与耳侧辫"
+      },
+      {
+        "stage": 4,
+        "path": "07_Renders/Continuity/04_ming_1080p.mp4",
+        "sha256": "ad3d423b55d41b30b495fefc7e6371d7fbbcfcbe8dfcc4c2da87321ece020f74",
+        "bytes": 24569093,
+        "frames": 180,
+        "start": 22.5,
+        "stopExclusive": 30,
+        "look": "明代方巾"
+      },
+      {
+        "stage": 5,
+        "path": "07_Renders/Continuity/05_qing_1080p.mp4",
+        "sha256": "7f308547e75e05b06ac03517321efae440224e63363756f0e80ff03a0c2455bd",
+        "bytes": 23726304,
+        "frames": 180,
+        "start": 30,
+        "stopExclusive": 37.5,
+        "look": "清代六瓣小帽、剃额与长辫"
+      },
+      {
+        "stage": 6,
+        "path": "07_Renders/Continuity/06_republic_1080p.mp4",
+        "sha256": "d9bf5065cf28b62078b8363a4255e042e332bf20f072e61cbde63bb6e3f3740a",
+        "bytes": 24652905,
+        "frames": 180,
+        "start": 37.5,
+        "stopExclusive": 45,
+        "look": "近代去帽，侧分短发"
+      },
+      {
+        "stage": 7,
+        "path": "07_Renders/Edition2/07_coop_1080p.mp4",
+        "sha256": "cdeea05c5cf5d61eb07026bba54cdcd6d30c7f05d77f28a9e07b71715f5cd262",
+        "bytes": 23605960,
+        "frames": 180,
+        "start": 45,
+        "stopExclusive": 52.5,
+        "look": "合作社时期短发加劳动布帽"
+      },
+      {
+        "stage": 8,
+        "path": "07_Renders/Edition2/08_reform_1080p.mp4",
+        "sha256": "0ea49d6c2f00bc8259cd482de5791a74603a098ee3bf2766517cdf19eb5f2831",
+        "bytes": 23667707,
+        "frames": 180,
+        "start": 52.5,
+        "stopExclusive": 60,
+        "look": "第八段前 26 帧接续劳动布帽，随后去帽"
+      },
+      {
+        "stage": 9,
+        "path": "07_Renders/Edition2/09_modern_1080p.mp4",
+        "sha256": "4f7765f22325388de582a684944317222b5babc5e0fa576bbee5e2d8bf3cb2b5",
+        "bytes": 66048346,
+        "frames": 504,
+        "start": 60,
+        "stopExclusive": 81,
+        "look": "当代延续第八段短发"
+      }
+    ],
+    "qa": {
+      "high": {
+        "modernFrames": 504,
+        "codec": "avc1.4d0032",
+        "frames": 1944,
+        "inOrder": true,
+        "minLumaG": 69.00805555555556,
+        "maxLumaG": 188.63444444444445,
+        "minMotion": 7.458888888888889,
+        "warning": ""
+      },
+      "light": {
+        "modernFrames": 504,
+        "codec": "avc1.4d0032",
+        "frames": 1944,
+        "inOrder": true,
+        "minLumaG": 69.07083333333334,
+        "maxLumaG": 188.33583333333334,
+        "minMotion": 6.408055555555555,
+        "warning": ""
+      },
+      "playback": {
+        "ended": true,
+        "seconds": 81,
+        "width": 1920,
+        "height": 1080,
+        "elapsed": 81046.09999996424,
+        "frames": 1940,
+        "dropped": 0,
+        "rows": [
+          [
+            0,
+            252.29999995231628,
+            0.210175
+          ],
+          [
+            1,
+            7689.5,
+            7.648207
+          ],
+          [
+            2,
+            15127.399999976158,
+            15.086112
+          ],
+          [
+            3,
+            22565.5,
+            22.524427
+          ],
+          [
+            4,
+            30268.19999998808,
+            30.227156
+          ],
+          [
+            5,
+            37705.19999998808,
+            37.66402
+          ],
+          [
+            6,
+            45143.89999997616,
+            45.103051
+          ],
+          [
+            7,
+            52581,
+            52.540286
+          ],
+          [
+            8,
+            60284.5,
+            60.242026
+          ],
+          [
+            9,
+            67720.79999995232,
+            67.68028
+          ],
+          [
+            10,
+            75165.59999996424,
+            75.124262
+          ]
+        ]
+      },
+      "audio": {
+        "rows": [
+          {
+            "chapter": 1,
+            "best": 0.999893103721349,
+            "diff": 0,
+            "ms": 0
+          },
+          {
+            "chapter": 2,
+            "best": 0.9998062513221154,
+            "diff": 0,
+            "ms": 0
+          },
+          {
+            "chapter": 3,
+            "best": 0.999931172224304,
+            "diff": 0,
+            "ms": 0
+          },
+          {
+            "chapter": 4,
+            "best": 0.9997279846464869,
+            "diff": 0,
+            "ms": 0
+          },
+          {
+            "chapter": 5,
+            "best": 0.9997793563317211,
+            "diff": 0,
+            "ms": 0
+          },
+          {
+            "chapter": 6,
+            "best": 0.9996545810126823,
+            "diff": 0,
+            "ms": 0
+          },
+          {
+            "chapter": 7,
+            "best": 0.9996851824203805,
+            "diff": 0,
+            "ms": 0
+          },
+          {
+            "chapter": 8,
+            "best": 0.9993021159043977,
+            "diff": 0,
+            "ms": 0
+          },
+          {
+            "chapter": 9,
+            "best": 0.9996838214307089,
+            "diff": 0,
+            "ms": 0
+          },
+          {
+            "chapter": 10,
+            "best": 0.9993536319050293,
+            "diff": 0,
+            "ms": 0
+          },
+          {
+            "chapter": 11,
+            "best": 0.9996755715120487,
+            "diff": 0,
+            "ms": 0
+          }
+        ],
+        "rms": 0.12555471997407489,
+        "peak": 0.7222786545753479,
+        "samples": 3888000,
+        "duration": 81,
+        "channels": 2
+      }
+    }
+  },
+  "edition2": {
+    "status": "exported_pending_feedback",
+    "base": "film-v1",
+    "retained": "保留合作社，放缓镜头并加强两端水岸衔接。",
+    "duration": 81,
+    "modernSeconds": 21,
+    "places": [
+      "西湖",
+      "飞来峰",
+      "大运河拱宸桥",
+      "钱江新城日月同辉",
+      "杭州奥体大小莲花",
+      "钱塘江大桥和六和塔"
+    ],
+    "cuts": [
+      1.015,
+      3.434,
+      6.619,
+      10.113,
+      12.934,
+      16.997
+    ],
+    "revisionRequest": "精修树木、延续骑行道，按钱江一桥原型建模，复核两岸地标关系并增加转场，柔化合作社段。",
+    "preservesOriginals": true,
+    "approved": false
+  },
+  "edition1": {
+    "currentStage": {
+      "id": 9,
+      "name": "当代中国",
+      "title": "钱塘向晚",
+      "revision": 1,
+      "status": "independently_exported",
+      "timeline": {
+        "start": 60,
+        "stopExclusive": 67.5,
+        "firstFrame": 1440,
+        "lastFrame": 1619
+      },
+      "videoQA": {
+        "decodedFrames": 180,
+        "ordered": true,
+        "video": "H.264",
+        "audio": "AAC 48 kHz stereo"
+      },
+      "clothing": {
+        "pelican": "湖蓝",
+        "traveler": "侧分短发、珊瑚色夹克、牛仔裤与运动鞋"
+      }
+    },
+    "video": "07_Renders/Modern_v1/Pelican_09_Modern_v1_1080p_24fps.mp4",
+    "final": {
+      "status": "delivered",
+      "authorization": "按用户最新指示不在第九段暂停。前八段通过，未将本次汇总视为用户已验收第九段或全片。",
+      "date": "2026-12-12",
+      "video": {
+        "path": "08_Final/Pelican_WestLake_Through_History_1080p24.mp4",
+        "sha256": "af6825fff4098591ec6172700db3ad24bf13ee0b4afacddeb840a75af5f2963c",
+        "bytes": 216669794
+      },
+      "proxy": {
+        "path": "08_Final/WestLake_720p24.mp4",
+        "sha256": "9116fccebdc696b98c6d73053cecb5c95a3f1260d393672e84002260e1150a0c",
+        "bytes": 69827581
+      },
+      "audio": {
+        "path": "08_Final/WestLake_Mix.wav",
+        "sha256": "4084b4fe86775da60fe983ca961327ad6a6d40a62f2abc98b37aa9eee6675ca8",
+        "bytes": 12960044
+      },
+      "cover": {
+        "path": "08_Final/WestLake_Cover.png",
+        "sha256": "a18823188736e194a5e1b268dff44ae7ba15677958bb8eb1ce27f616ae70b6f9",
+        "bytes": 2664993
+      },
+      "coverIncludedInVideo": false,
+      "frames": 1620,
+      "fps": 24,
+      "duration": 67.5,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "format": "H.264 / AAC-LC",
+      "sheet": "08_Final/九段画面.jpg",
+      "heads": "08_Final/旅人发式与冠帽.jpg",
+      "verification": "10_Documentation/全片交付与验证.md",
+      "chapters": [
+        {
+          "stage": 1,
+          "path": "07_Renders/Continuity/01_tang_1080p.mp4",
+          "sha256": "3a27fc02ec0e2a1f515cb32f345e9e622c73bab8119c2948b07304c5de6a6610",
+          "bytes": 23731081,
+          "frames": 180,
+          "start": 0,
+          "stopExclusive": 7.5,
+          "look": "保留唐朝幞头"
+        },
+        {
+          "stage": 2,
+          "path": "07_Renders/Continuity/02_song_1080p.mp4",
+          "sha256": "048c00e24058530b60f2f3852135304d0c0bb923bbbc8b39ebc751ecbdcf3b3f",
+          "bytes": 25087114,
+          "frames": 180,
+          "start": 7.5,
+          "stopExclusive": 15,
+          "look": "南宋缩短的直脚幞头"
+        },
+        {
+          "stage": 3,
+          "path": "07_Renders/Continuity/03_yuan_1080p.mp4",
+          "sha256": "6354c366bdb8ce86e54abf0c100ea63004c6d4f1a9c236fc51bb3526feff6a7f",
+          "bytes": 23514000,
+          "frames": 180,
+          "start": 15,
+          "stopExclusive": 22.5,
+          "look": "元代钹笠与耳侧辫"
+        },
+        {
+          "stage": 4,
+          "path": "07_Renders/Continuity/04_ming_1080p.mp4",
+          "sha256": "ad3d423b55d41b30b495fefc7e6371d7fbbcfcbe8dfcc4c2da87321ece020f74",
+          "bytes": 24569093,
+          "frames": 180,
+          "start": 22.5,
+          "stopExclusive": 30,
+          "look": "明代方巾"
+        },
+        {
+          "stage": 5,
+          "path": "07_Renders/Continuity/05_qing_1080p.mp4",
+          "sha256": "7f308547e75e05b06ac03517321efae440224e63363756f0e80ff03a0c2455bd",
+          "bytes": 23726304,
+          "frames": 180,
+          "start": 30,
+          "stopExclusive": 37.5,
+          "look": "清代六瓣小帽、剃额与长辫"
+        },
+        {
+          "stage": 6,
+          "path": "07_Renders/Continuity/06_republic_1080p.mp4",
+          "sha256": "d9bf5065cf28b62078b8363a4255e042e332bf20f072e61cbde63bb6e3f3740a",
+          "bytes": 24652905,
+          "frames": 180,
+          "start": 37.5,
+          "stopExclusive": 45,
+          "look": "近代去帽，侧分短发"
+        },
+        {
+          "stage": 7,
+          "path": "07_Renders/Continuity/07_coop_1080p.mp4",
+          "sha256": "9e15635966aa8f8c297a5527c70adab239eecfc3c0c6164bbe2d74fd91505773",
+          "bytes": 23688205,
+          "frames": 180,
+          "start": 45,
+          "stopExclusive": 52.5,
+          "look": "合作社时期短发加劳动布帽"
+        },
+        {
+          "stage": 8,
+          "path": "07_Renders/Continuity/08_reform_1080p.mp4",
+          "sha256": "c47d735f2f4d76717ae8de9199c47aff15cef5cdd466c6f1b2726091c70ef1a7",
+          "bytes": 23759223,
+          "frames": 180,
+          "start": 52.5,
+          "stopExclusive": 60,
+          "look": "第八段前 26 帧接续劳动布帽，随后去帽"
+        },
+        {
+          "stage": 9,
+          "path": "07_Renders/Continuity/09_modern_1080p.mp4",
+          "sha256": "4e006ef8c006313c915764cde15fc7509d422699d0494c65dbe34764fcd7f252",
+          "bytes": 23832058,
+          "frames": 180,
+          "start": 60,
+          "stopExclusive": 67.5,
+          "look": "当代延续第八段短发"
+        }
+      ],
+      "qa": {
+        "high": {
+          "codec": "avc1.4d0032",
+          "frames": 1620,
+          "inOrder": true,
+          "minLumaG": 69.00805555555556,
+          "maxLumaG": 188.63444444444445,
+          "minMotion": 8.9825,
+          "warning": ""
+        },
+        "light": {
+          "codec": "avc1.4d0032",
+          "frames": 1620,
+          "inOrder": true,
+          "minLumaG": 69.07083333333334,
+          "maxLumaG": 188.33583333333334,
+          "minMotion": 8.038611111111111,
+          "warning": ""
+        },
+        "playback": {
+          "ended": true,
+          "seconds": 67.5,
+          "width": 1920,
+          "height": 1080,
+          "elapsed": 67543.90000003576,
+          "frames": 1616,
+          "dropped": 0,
+          "rows": [
+            [
+              0,
+              259.60000002384186,
+              0.218623
+            ],
+            [
+              1,
+              7697,
+              7.655598
+            ],
+            [
+              2,
+              15150,
+              15.10903
+            ],
+            [
+              3,
+              22595.200000047684,
+              22.553912
+            ],
+            [
+              4,
+              30290.5,
+              30.249216
+            ],
+            [
+              5,
+              37738.90000003576,
+              37.69729
+            ],
+            [
+              6,
+              45166.10000002384,
+              45.123818
+            ],
+            [
+              7,
+              52602.80000001192,
+              52.561383
+            ],
+            [
+              8,
+              60305.700000047684,
+              60.26404
+            ],
+            [
+              9,
+              67541.10000002384,
+              67.5
+            ]
+          ]
+        },
+        "audio": {
+          "rows": [
+            {
+              "chapter": 1,
+              "best": 0.999893103721349,
+              "diff": 0,
+              "ms": 0
+            },
+            {
+              "chapter": 2,
+              "best": 0.9998062513221154,
+              "diff": 0,
+              "ms": 0
+            },
+            {
+              "chapter": 3,
+              "best": 0.999931172224304,
+              "diff": 0,
+              "ms": 0
+            },
+            {
+              "chapter": 4,
+              "best": 0.9997279846464869,
+              "diff": 0,
+              "ms": 0
+            },
+            {
+              "chapter": 5,
+              "best": 0.9997793563317211,
+              "diff": 0,
+              "ms": 0
+            },
+            {
+              "chapter": 6,
+              "best": 0.9996545810126823,
+              "diff": 0,
+              "ms": 0
+            },
+            {
+              "chapter": 7,
+              "best": 0.9997213399964563,
+              "diff": 0,
+              "ms": 0
+            },
+            {
+              "chapter": 8,
+              "best": 0.9993453672216925,
+              "diff": 0,
+              "ms": 0
+            },
+            {
+              "chapter": 9,
+              "best": 0.9996482232373073,
+              "diff": 0,
+              "ms": 0
+            }
+          ],
+          "rms": 0.1249805510611671,
+          "peak": 0.7168465256690979,
+          "samples": 3240000,
+          "duration": 67.5,
+          "channels": 2
+        }
+      }
+    }
+  }
+}

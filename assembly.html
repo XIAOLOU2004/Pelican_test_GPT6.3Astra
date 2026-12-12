@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <link rel="icon" href="data:,"><title>Pelican 骑行西湖 · 千年中国</title><link href="./studio.css" rel="stylesheet">
+<link rel="stylesheet" href="./film.css">
+</head>
+<body>
+<main>
+ <header>
+  <div class="brand">
+   <svg class="seal" viewBox="0 0 54 54" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round">
+   <circle cx="27" cy="27" r="24.5" stroke-width="1.5" />
+   <circle cx="34" cy="15" r="4.7" fill="#cc633f" stroke="none"/>
+   <path d="M5 31Q12 29 20 15Q24 23 31 26L37 22L48 31M12 34L42 34M16 38L33 38M24 42L30 42" stroke-width="1.7"/>
+   <path d="M13 31Q21 28 25 22M31 26L37 30M33 38H37" stroke-width="1.3"/>
+   </svg>
+   <div><h1><em>Pelican</em> 骑行西湖<span> · </span>千年中国</h1><p>WEST LAKE &nbsp; / &nbsp; A JOURNEY THROUGH TIME</p></div>
+  </div>
+
+  <div class="state"><i></i>全片合成</div>
+ </header>
+ <section id="player"><video controls id="result" poster="./08_Final/Edition2/九段画面.jpg" aria-label="合成结果"></video></section>
+ <section class="export">
+  <div class="info"><div class="chapter">合</div><div><h2>九段合成 <span>水光随行</span></h2>
+   <small id="message" role="status">使用 前六段原片、后三段修订版和完整混音。</small></div></div>
+  <div class="actions">
+   <select id="quality" aria-label="分辨率"><option value="1080">1080p 高清</option><option value="720">720p 轻量</option></select>
+   <button type="button" id="join">合成全片</button><a id="saveFilm" hidden download>下载视频</a>
+  </div>
+ </section>
+ <progress style="width:100%;margin-bottom:18px" value="0" max="1944"></progress>
+ <footer><a href="./index.html">← 返回全片</a><a href="./edition.html">3D 章节预览</a><a href="./08_Final/Edition2/WestLake_Mix.wav" download>下载混音</a><button type="button" id="mix" style="color:inherit">重新生成混音</button></footer>
+</main>
+<script type="module">
+ import {makeFilm,fullName} from './06_Scenes/finish81.js';
+ const $=id=>document.getElementById(id),msg=$('message'),bar=document.querySelector('progress');
+ function lock(v){for(const id of ['join','quality','mix'])$(id).disabled=v}
+ $('join').onclick=async()=>{
+  lock(true);bar.value=0;msg.textContent='正在读取音轨，请保持页面可见。';
+  const a=$('saveFilm'),small=$('quality').value==='720';
+  if(a.href.startsWith('blob:')){URL.revokeObjectURL(a.href);a.hidden=true}
+  try{
+   const file=await makeFilm((n,total)=>{bar.value=n;msg.textContent='正在合成　'+n+' / '+total+' 帧'},small);
+   a.href=$('result').src=URL.createObjectURL(file);a.download=small?'WestLake_720p24.mp4':fullName;
+   a.hidden=false;msg.textContent='合成完成　·　81 秒　·　'+(file.size/1048576).toFixed(1)+' MB';
+  }catch(e){msg.textContent=e.message}finally{lock(false)}
+ };
+ $('mix').onclick=async()=>{
+  lock(true);msg.textContent='正在合成配乐与环境声…';
+  try{
+   const {mix,wave}=await import('./06_Scenes/mix81.js');
+   const a=document.createElement('a');a.download='WestLake_Mix.wav';
+   a.href=URL.createObjectURL(new Blob([wave(await mix())],{type:'audio/wav'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),60000);
+   msg.textContent='已导出混音。如需用于新合成，请替换工程副本中 08_Final/Edition2 下的同名文件。';
+  }catch(e){msg.textContent=e.message}finally{lock(false)}
+ };
+</script></body></html>

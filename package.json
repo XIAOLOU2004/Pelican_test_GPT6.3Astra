@@ -1,0 +1,7 @@
+{
+  "name": "pelican-west-lake",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node 09_Scripts/serve.mjs", "build": "node 09_Scripts/build.mjs" }
+}

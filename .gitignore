@@ -1,0 +1,13 @@
+# Drop user-provided references here without publishing them by accident.
+01_References/*
+!01_References/README.md
+node_modules/
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
+/work/
+/Delivery/
+/08_Final/Pelican_WestLake_Through_History_1080p24.mp4
+
+/08_Final/Edition2/Pelican_WestLake_Through_History_1080p24.mp4

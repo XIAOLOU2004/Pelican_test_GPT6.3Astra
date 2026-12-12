@@ -1,0 +1,21 @@
+main{width:min(100%,max(862px,calc((100vh - 290px)*1.77778)))}
+#player{position:relative;isolation:isolate;overflow:hidden;border-radius:13px;background:#173f36;box-shadow:0 16px 40px -16px #092d2e6b}
+video{width:100%;height:auto;aspect-ratio:16/9;display:block;object-fit:contain}
+video:fullscreen{background:#090f10}
+#watch{position:absolute;inset:0;margin:auto;height:68px;width:68px;border:1px solid #fff8;border-radius:50%;color:white;background:#123d38a8;backdrop-filter:blur(7px);box-shadow:0 3px 18px #001c2122}
+#watch:hover{background:var(--red)}
+#watch svg{width:28px;height:28px;margin-left:4px}
+.export{padding:19px 0}
+.actions #studio{background:transparent;color:var(--pine);border:1px solid #93aca3}
+.actions #studio:hover{background:#d6e8df}
+#download{background:var(--pine);border:1px solid var(--pine)}
+#download:hover{background:#206c60}
+nav{display:grid;grid-template-columns:repeat(9,1fr);gap:6px;margin-bottom:19px}
+nav button{position:relative;background:transparent;border:0;display:flex;flex-direction:column;justify-content:center;gap:6px;align-items:flex-start;color:var(--ink);padding:10px 4px 0;border-top:3px solid #c2d0c6;border-radius:0;font:600 15px 'STSong','SimSun',serif}
+nav button[aria-current=true]{color:var(--red);border-top-color:var(--red)}
+nav button:hover{color:var(--red);background:#fff6}
+nav span{letter-spacing:1.25px;font:11px Consolas,monospace;color:var(--faded)}
+footer{flex-wrap:wrap;gap:13px}
+a,button{cursor:pointer}
+@media(max-width:900px){main{width:100%}nav{grid-template-columns:repeat(5,1fr);gap:14px 6px}header{height:74px}nav button{font-size:14px}}
+@media(max-width:620px){.export{gap:13px}#watch{width:46px;height:46px}#watch svg{width:18px;height:18px}.actions{width:100%;justify-content:space-between}.actions>*{font-size:12px}h2 span{font-size:15px}.state{display:none}nav button{font-size:13px}nav span{font-size:10px}}
